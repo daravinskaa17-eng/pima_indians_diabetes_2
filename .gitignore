@@ -1,0 +1,35 @@
+# Данные и результаты не публикуются
+data/*
+!data/README.md
+*.csv
+*.xlsx
+figures/*
+!figures/.gitkeep
+results/
+models/
+*.joblib
+*.pkl
+*.pptx
+*.pdf
+*.docx
+# Окружение и временные файлы
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Секреты
+.env
+*.key
+kaggle.json
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
